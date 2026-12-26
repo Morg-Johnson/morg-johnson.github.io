@@ -1,13 +1,13 @@
-# Morgan Johnson Portfolio
+# Morgan Johnson portfolio
 
-## GitHub Pages setup
-1. Create a public GitHub repository named exactly `morg-johnson.github.io`.
-2. Unzip this package on your computer.
-3. Upload `index.html` and `styles.css` to the root of the repository (do not upload the ZIP itself).
-4. Commit the files.
-5. In the repository, go to Settings > Pages.
-6. Under Build and deployment, select Deploy from a branch.
-7. Choose `main` and `/(root)`, then Save.
-8. Your site will publish at `https://morg-johnson.github.io`.
+Upload the CONTENTS of this folder (not the folder or ZIP itself) to the root of the existing morg-johnson.github.io repository. Replace index.html, styles.css, and README.md; add the six project HTML files and assets folder. Commit to main. Keep existing GitHub Pages settings. Check the homepage and project links after deployment.
 
-All six project screenshots are embedded directly inside `index.html`, so there is no image/assets folder to maintain and image paths cannot break.
+Project routes:
+- /melody-records.html
+- /nhl-erp.html
+- /dodgers-analysis.html
+- /studysphere.html
+- /cravings-compass.html
+- /dog-boutique.html
+
+Original screenshots for StudySphere and Cravings Compass are retained in assets. Other project pages use text until approved project media is available. No private client material, resume, or unsupported results are published. Review the descriptions, contact email, and external profile links before deployment.
